@@ -1,5 +1,5 @@
 # 0.2.0 (Dec 15, 2026)
-* Added `var.post_quantum_key_exchange` to control post-quantum key exchange on the HTTPS proxy. Not set by default, which keeps Google Cloud's default.
+* Enabled post-quantum key exchange on the HTTPS proxy. Existing SSL policies are updated in place on the next apply.
 * **Requires `gcp-gcs-site` 0.1.0 or later.** This module now needs the `google` provider `>= 7.35.0`, which the app module locks.
 
 # 0.1.12 (Sep 04, 2026)
