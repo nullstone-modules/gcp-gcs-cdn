@@ -14,6 +14,8 @@ This connection is also used to create an HTTPS connection.
 The CDN is configured to redirect HTTP:80 traffic to HTTPS:443 by serving HTTP traffic with `HTTP 301 (Moved Permanently)`.
 HTTPS enforces TLS 1.2+ (GCP SSL policy profile `RESTRICTED`); clients on TLS 1.0/1.1 are rejected.
 
+Post-quantum key exchange (X25519MLKEM768) is enabled. Clients that don't support it fall back to standard key exchange.
+
 ## Versioned Assets
 
 For a static site that has versioned assets enabled, the assets for each code version are stored in a directory within Google Cloud Storage.
